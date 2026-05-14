@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Bienestar Mental</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">🌿 Guía de Bienestar</div>
+  <ul class="nav-links">
+    <li><a href="#salud-mental">Salud mental</a></li>
+    <li><a href="#ansiedad">Ansiedad</a></li>
+    <li><a href="#meditacion">Meditación</a></li>
+    <li><a href="#respiracion">Respiración</a></li>
+    <li><a href="#cognitivo">TCC</a></li>
+    <li><a href="#emociones">Emociones</a></li>
+    <li><a href="#recursos">Recursos</a></li>
+  </ul>
+</nav>
+
+<!-- COVER -->
+<section class="cover">
+  <div class="cover-leaves"></div>
+  <div class="cover-circle"></div>
+  <div class="cover-circle"></div>
+  <div class="cover-circle"></div>
+  <div class="cover-content">
+    <div class="cover-tag">Recurso de apoyo · Salud mental</div>
+    <h1 class="cover-title">Guía de<br><em>Bienestar</em><br>Mental</h1>
+    <p class="cover-subtitle">Herramientas y prácticas para cuidar tu salud emocional en el día a día</p>
+    <div class="cover-scroll">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      comenzar
+    </div>
+  </div>
+</section>
+
+<!-- -- SALUD MENTAL -- -->
+<section class="section fade-in" id="salud-mental">
+  <div class="section-label">01 · fundamentos</div>
+  <h2 class="section-title">¿Qué es la salud mental?</h2>
+  <p class="section-intro">La salud mental no es solo la ausencia de enfermedad. Es la capacidad de sentir, pensar, relacionarte y adaptarte de manera que te permita vivir con bienestar.</p>
+
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">🧠</div>
+      <div class="card-title">Estado emocional</div>
+      <div class="card-text">Cómo procesamos y expresamos lo que sentimos en el día a día.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <div class="card-title">Relaciones</div>
+      <div class="card-text">La calidad de los vínculos que construimos con nosotros mismos y con otros.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚖️</div>
+      <div class="card-title">Adaptación</div>
+      <div class="card-text">La capacidad de afrontar el estrés, los cambios y los retos de la vida.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🌱</div>
+      <div class="card-title">Crecimiento</div>
+      <div class="card-text">El potencial de desarrollarnos, aprender y encontrar sentido en lo que vivimos.</div>
+    </div>
+  </div>
+
+  <div class="accent-block sage">
+    <h3>¿Por qué es importante?</h3>
+    <ul>
+      <li>Afecta cómo pensamos, sentimos y actuamos</li>
+      <li>Influye en cómo manejamos el estrés y tomamos decisiones</li>
+      <li>Impacta nuestra salud física directamente</li>
+      <li>Determina la calidad de nuestras relaciones</li>
+      <li>Es tan importante como la salud del cuerpo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- -- ANSIEDAD Y DEPRESIÓN -- -->
+<section class="section fade-in" id="ansiedad">
+  <div class="section-label">02 · conocer para entender</div>
+  <h2 class="section-title">Ansiedad y depresión</h2>
+  <p class="section-intro">Conocer estos estados nos ayuda a identificarlos, ponerles nombre y buscar apoyo a tiempo. Nombrar lo que sentimos ya es un primer paso.</p>
+
+  <div class="accent-block terra anxiety-block">
+    <h3>¿Qué es la ansiedad?</h3>
+    <p class="accent-paragraph">Una respuesta natural del cuerpo ante una amenaza percibida. Se vuelve problemática cuando aparece de forma intensa, frecuente o sin causa clara.</p>
+    <ul>
+      <li>Preocupación excesiva o difícil de controlar</li>
+      <li>Tensión muscular, palpitaciones, dificultad para respirar</li>
+      <li>Dificultad para concentrarse o dormir</li>
+      <li>Sensación de peligro o catástrofe inminente</li>
+      <li>Evitar situaciones que generan miedo</li>
+    </ul>
+  </div>
+
+  <div class="accent-block lav depression-block">
+    <h3>¿Qué es la depresión?</h3>
+    <p class="accent-paragraph">Más que tristeza. Es un estado persistente que afecta el pensamiento, la energía y el interés por la vida.</p>
+    <ul>
+      <li>Tristeza persistente o sensación de vacío</li>
+      <li>Pérdida de interés en actividades antes placenteras</li>
+      <li>Fatiga o falta de energía casi todo el tiempo</li>
+      <li>Cambios en el sueño o el apetito</li>
+      <li>Sentimientos de inutilidad o culpa excesiva</li>
+    </ul>
+  </div>
+
+  <!-- CHECKLIST INTERACTIVO -->
+  <div class="thought-tool">
+    <h3>¿Estrés normal o algo más?</h3>
+    <p>Marca lo que has experimentado con frecuencia en las últimas dos semanas. Esto no es un diagnóstico, es una invitación a la autoobservación.</p>
+    <div class="stress-check" id="stressCheck">
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Me cuesta mucho descansar aunque esté cansado/a</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Me preocupo por cosas que antes no me afectaban</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Siento tensión o pesadez en el cuerpo con frecuencia</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Me ha costado disfrutar cosas que antes me gustaban</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Me irrito o reacciono de formas que después lamento</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">Tengo pensamientos repetitivos que no puedo detener</div>
+      </div>
+      <div class="stress-item" onclick="toggleStress(this)">
+        <div class="stress-cb"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="stress-label">He evitado situaciones o personas para no sentir malestar</div>
+      </div>
+    </div>
+    <div class="stress-result" id="stressResult">
+      <strong id="stressLevel"></strong>
+      <span id="stressMsg"></span>
+    </div>
+  </div>
+</section>
+
+<!-- -- TRANSICIÓN -- -->
+<section class="section fade-in" id="como-ayuda">
+  <div class="transition-card">
+    <div class="transition-glow"></div>
+    <div class="transition-content">
+      <div class="transition-tag">¿y ahora qué?</div>
+      <h2 class="transition-title">¿Por qué estas herramientas<br><em>pueden ayudarte?</em></h2>
+      <p class="transition-intro">
+        La ansiedad y la depresión se alimentan de patrones: formas de pensar, de respirar, de relacionarte con tus emociones. Las herramientas que vienen a continuación no son trucos - son prácticas que interrumpen esos patrones desde adentro.
+      </p>
+      <div class="transition-grid">
+        <div class="transition-item">
+          <div class="transition-icon">🧘</div>
+          <div class="transition-item-title">Meditación</div>
+          <div class="transition-item-text">Entrena el sistema nervioso para salir del modo alarma y recuperar calma desde adentro.</div>
+        </div>
+        <div class="transition-item">
+          <div class="transition-icon">🌬️</div>
+          <div class="transition-item-title">Respiración</div>
+          <div class="transition-item-text">Activa el nervio vago y frena la respuesta de estrés en segundos. Es tu regulador más rápido.</div>
+        </div>
+        <div class="transition-item">
+          <div class="transition-icon">💭</div>
+          <div class="transition-item-title">Técnicas cognitivas</div>
+          <div class="transition-item-text">Interrumpen los pensamientos que alimentan la ansiedad o la depresión antes de que tomen control.</div>
+        </div>
+        <div class="transition-item">
+          <div class="transition-icon">🎭</div>
+          <div class="transition-item-title">Vocabulario emocional</div>
+          <div class="transition-item-text">Nombrar lo que sentimos con precisión reduce su intensidad. No es magia - es neurociencia.</div>
+        </div>
+      </div>
+      <p class="transition-note">
+        Ninguna herramienta reemplaza la terapia - pero lo que practiques entre sesiones puede cambiarlo todo.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- -- MEDITACIÓN -- -->
+<section class="section fade-in" id="meditacion">
+  <div class="section-label">03 · práctica</div>
+  <h2 class="section-title">¿Qué es la meditación?</h2>
+  <p class="section-intro">No se trata de vaciar la mente. Se trata de aprender a observar lo que hay en ella sin reaccionar automáticamente.</p>
+
+  <div class="cards-grid med-intro-grid">
+    <div class="card">
+      <div class="card-icon">👁</div>
+      <div class="card-title">Observar, no controlar</div>
+      <div class="card-text">Los pensamientos aparecen solos. La práctica es notarlos sin engancharte.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔄</div>
+      <div class="card-title">La mente divaga</div>
+      <div class="card-text">Es completamente normal. Volver al presente cada vez que te pierdes es la práctica.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">⏱</div>
+      <div class="card-title">5 minutos bastan</div>
+      <div class="card-text">No necesitas horas. La consistencia importa más que la duración.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🙋</div>
+      <div class="card-title">Para todos</div>
+      <div class="card-text">No hay requisitos. Cualquier persona puede meditar, sin importar sus creencias.</div>
+    </div>
+  </div>
+
+  <h3 class="subsection-title">Tipos de meditación</h3>
+  <div class="med-grid">
+    <div class="med-card med-mindfulness">
+      <div class="med-icon">🍃</div>
+      <div class="med-name">Mindfulness</div>
+      <div class="med-desc">Atención plena al momento presente, sin juzgar.</div>
+      <div class="med-time">Ideal para principiantes</div>
+    </div>
+    <div class="med-card med-metta">
+      <div class="med-icon">❤️</div>
+      <div class="med-name">Metta</div>
+      <div class="med-desc">Meditación de amor y bondad hacia uno mismo y otros.</div>
+      <div class="med-time">Para cultivar compasión</div>
+    </div>
+    <div class="med-card med-body-scan">
+      <div class="med-icon">🫁</div>
+      <div class="med-name">Body Scan</div>
+      <div class="med-desc">Recorrer el cuerpo conscientemente, notando sensaciones.</div>
+      <div class="med-time">Para conectar con el cuerpo</div>
+    </div>
+    <div class="med-card med-guided">
+      <div class="med-icon">🎙</div>
+      <div class="med-name">Guiada</div>
+      <div class="med-desc">Con la voz de un instructor que va indicando el camino.</div>
+      <div class="med-time">Fácil para empezar</div>
+    </div>
+    <div class="med-card med-movement">
+      <div class="med-icon">🚶</div>
+      <div class="med-name">En movimiento</div>
+      <div class="med-desc">Atención plena mientras caminas, haces yoga o tai-chi.</div>
+      <div class="med-time">Si no puedes quedarte quieto</div>
+    </div>
+    <div class="med-card med-visualization">
+      <div class="med-icon">🌅</div>
+      <div class="med-name">Visualización</div>
+      <div class="med-desc">Crear imágenes mentales de calma o metas para enfocar la mente.</div>
+      <div class="med-time">Para alivio inmediato</div>
+    </div>
+  </div>
+</section>
+
+<!-- -- RESPIRACIÓN -- -->
+<section class="section fade-in" id="respiracion">
+  <div class="section-label">04 · regulación</div>
+  <h2 class="section-title">La respiración como ancla</h2>
+  <p class="section-intro">La respiración es el único sistema del cuerpo que funciona tanto automáticamente como de forma voluntaria. Eso la convierte en la herramienta de regulación más poderosa y accesible que tenemos.</p>
+
+  <div class="accent-block sky breathing-info">
+    <h3>¿Por qué importa respirar bien?</h3>
+    <ul>
+      <li>Conecta directamente el cuerpo y la mente</li>
+      <li>Respirar mal (rápido, superficial) activa el sistema de alarma</li>
+      <li>Respirar bien activa el nervio vago y el sistema de calma</li>
+      <li>Es la herramienta de regulación más accesible que existe</li>
+      <li>Está disponible en cualquier momento y lugar, sin costo</li>
+    </ul>
+  </div>
+
+  <!-- EJERCICIO INTERACTIVO DE RESPIRACIÓN -->
+  <div class="breathing-container">
+    <div class="breathing-title">Ejercicio de respiración guiada</div>
+    <div class="breathing-desc">Elige una técnica y sigue el ritmo visual</div>
+
+    <div class="breath-selector">
+      <button class="breath-btn active" data-tech="478" onclick="selectTech(this)">4-7-8</button>
+      <button class="breath-btn" data-tech="box" onclick="selectTech(this)">En caja</button>
+      <button class="breath-btn" data-tech="coherente" onclick="selectTech(this)">Coherente</button>
+      <button class="breath-btn" data-tech="abdominal" onclick="selectTech(this)">Abdominal</button>
+    </div>
+
+    <div class="breath-circle-wrap">
+      <div class="breath-circle">
+        <div class="breath-inner" id="breathInner"></div>
+      </div>
+      <div class="breath-phase" id="breathPhase">Listo para empezar</div>
+    </div>
+
+    <div class="breath-timer" id="breathTimer">-</div>
+    <div class="breath-tech-desc" id="breathTechDesc">
+      Inhala 4s → Retén 7s → Exhala 8s · Ideal para ansiedad aguda
+    </div>
+    <button class="breath-start" id="breathStartBtn" onclick="toggleBreath()">Comenzar</button>
+  </div>
+</section>
+
+<!-- -- TCC -- -->
+<section class="section fade-in" id="cognitivo">
+  <div class="section-label">05 · herramientas cognitivo-conductuales</div>
+  <h2 class="section-title">Cambia cómo piensas, cambia cómo te sientes</h2>
+  <p class="section-intro">Las técnicas cognitivo-conductuales se basan en un principio simple pero poderoso: los pensamientos influyen en las emociones, y las emociones influyen en el comportamiento. Aprender a identificar y cuestionar patrones de pensamiento nos da una palanca enorme.</p>
+
+  <div class="cards-grid tcc-grid">
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <div class="card-title">Registro de pensamientos</div>
+      <div class="card-text">Escribir qué pensé, qué sentí y qué hice en situaciones difíciles.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔄</div>
+      <div class="card-title">Reestructuración cognitiva</div>
+      <div class="card-text">Identificar pensamientos distorsionados y reemplazarlos por otros más realistas.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔍</div>
+      <div class="card-title">Distorsiones cognitivas</div>
+      <div class="card-text">Patrones de pensamiento negativos automáticos: catastrofismo, lectura de mente, todo-o-nada.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🪜</div>
+      <div class="card-title">Exposición gradual</div>
+      <div class="card-text">Enfrentarse poco a poco a lo que genera miedo para reducir la ansiedad.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">✅</div>
+      <div class="card-title">Activación conductual</div>
+      <div class="card-text">Retomar actividades que generan bienestar cuando la depresión nos paraliza.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">💡</div>
+      <div class="card-title">Resolución de problemas</div>
+      <div class="card-text">Estructura para tomar decisiones y afrontar situaciones de forma más eficaz.</div>
+    </div>
+  </div>
+
+  <!-- CUESTIONADOR DE PENSAMIENTOS -->
+  <div class="thought-tool">
+    <h3>Cuestiona un pensamiento</h3>
+    <p>Escribe un pensamiento que te esté generando malestar. Te acompañamos a examinarlo desde diferentes ángulos.</p>
+    <textarea class="thought-input" id="thoughtInput" rows="3" placeholder="Ej: 'Nunca hago nada bien', 'No le importo a nadie', 'Todo va a salir mal'..."></textarea>
+    <button class="thought-btn" onclick="questionThought()">Examinar este pensamiento</button>
+    <div class="question-cards" id="questionCards"></div>
+  </div>
+</section>
+
+<!-- -- EMOCIONES -- -->
+<section class="section fade-in" id="emociones">
+  <div class="section-label">06 · vocabulario emocional</div>
+  <h2 class="section-title">Rueda de las emociones</h2>
+  <p class="section-intro">Nombrar lo que sentimos con precisión reduce su intensidad. Cuanto más específico sea tu vocabulario emocional, más capacidad tienes de regularte.</p>
+
+  <div class="emotion-tool">
+    <h3>¿Qué estás sintiendo ahora?</h3>
+    <p>Elige primero la emoción principal y luego afina.</p>
+    <div class="primary-emotions">
+      <button class="em-btn joy" onclick="selectEmotion(this,'joy')">😊 Alegría</button>
+      <button class="em-btn sad" onclick="selectEmotion(this,'sad')">😔 Tristeza</button>
+      <button class="em-btn fear" onclick="selectEmotion(this,'fear')">😰 Miedo</button>
+      <button class="em-btn anger" onclick="selectEmotion(this,'anger')">😤 Enojo</button>
+      <button class="em-btn disgust" onclick="selectEmotion(this,'disgust')">😒 Desagrado</button>
+      <button class="em-btn surprise" onclick="selectEmotion(this,'surprise')">😲 Sorpresa</button>
+    </div>
+
+    <div class="secondary-area" id="secondaryArea">
+      <div class="secondary-title">Afina tu emoción</div>
+      <div class="secondary-emotions" id="secondaryEmotions"></div>
+
+      <div class="body-area">
+        <div class="body-label">¿Dónde lo sientes en tu cuerpo?</div>
+        <div class="body-parts" id="bodyParts">
+          <div class="body-part" onclick="toggleBodyPart(this)">Pecho</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Garganta</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Estómago</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Cabeza</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Mandíbula</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Hombros</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Manos</div>
+          <div class="body-part" onclick="toggleBodyPart(this)">Piernas</div>
+        </div>
+      </div>
+
+      <div class="emotion-reflection" id="emotionReflection"></div>
+    </div>
+  </div>
+</section>
+
+<!-- -- OTROS RECURSOS -- -->
+<section class="section fade-in" id="otros">
+  <div class="section-label">07 · más herramientas</div>
+  <h2 class="section-title">Otros recursos de bienestar</h2>
+
+  <!-- GROUNDING 5-4-3-2-1 -->
+  <div class="grounding-tool">
+    <h3>Técnica de grounding 5-4-3-2-1</h3>
+    <p>Cuando la ansiedad o el pánico aparecen, este ejercicio te ancla al presente en segundos.</p>
+    <div class="grounding-steps" id="groundingSteps">
+      <div class="grounding-step active" id="gstep-0">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <div class="s-num">5</div>
+          <div class="s-label">cosas que puedes <strong class="sense-highlight">ver</strong></div>
+          <div class="s-sense">👁 Mira a tu alrededor</div>
+        </div>
+      </div>
+      <div class="grounding-step" id="gstep-1">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <div class="s-num">4</div>
+          <div class="s-label">cosas que puedes <strong class="sense-highlight">tocar</strong></div>
+          <div class="s-sense">✋ Siente texturas a tu alrededor</div>
+        </div>
+      </div>
+      <div class="grounding-step" id="gstep-2">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <div class="s-num">3</div>
+          <div class="s-label">cosas que puedes <strong class="sense-highlight">escuchar</strong></div>
+          <div class="s-sense">👂 Pon atención a los sonidos</div>
+        </div>
+      </div>
+      <div class="grounding-step" id="gstep-3">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <div class="s-num">2</div>
+          <div class="s-label">cosas que puedes <strong class="sense-highlight">oler</strong></div>
+          <div class="s-sense">👃 Inhala y presta atención</div>
+        </div>
+      </div>
+      <div class="grounding-step" id="gstep-4">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <div class="s-num">1</div>
+          <div class="s-label">cosa que puedes <strong class="sense-highlight">saborear</strong></div>
+          <div class="s-sense">👅 Nota algún sabor presente</div>
+        </div>
+      </div>
+    </div>
+    <input class="grounding-input" id="groundingInput" placeholder="Escribe aquí lo que percibes..." />
+    <button class="grounding-next" onclick="nextGrounding()">Siguiente sentido →</button>
+    <div class="grounding-complete" id="groundingComplete">
+      ✨ Ejercicio completo. Tu sistema nervioso ya está más tranquilo.
+    </div>
+  </div>
+
+  <!-- JOURNALING -->
+  <div class="journal-tool">
+    <h3>Diario emocional</h3>
+    <p>Escribir lo que sentimos ayuda a procesar emociones entre sesiones. Elige un punto de partida o escribe libremente.</p>
+    <div class="journal-prompts">
+      <button class="journal-prompt" onclick="setPrompt(this, '¿Qué emoción predominó hoy y qué la generó?')">Emoción del día</button>
+      <button class="journal-prompt" onclick="setPrompt(this, '¿Qué pensamiento repetitivo tuve hoy? ¿Es verdadero?')">Pensamiento repetitivo</button>
+      <button class="journal-prompt" onclick="setPrompt(this, '¿Qué necesito que no me estoy dando?')">¿Qué necesito?</button>
+      <button class="journal-prompt" onclick="setPrompt(this, '¿Qué fue difícil hoy y cómo lo manejé?')">Dificultad del día</button>
+      <button class="journal-prompt" onclick="setPrompt(this, 'Escribe libremente lo que necesites soltar...')">Escritura libre</button>
+    </div>
+    <textarea class="journal-textarea" id="journalArea" placeholder="Empieza a escribir aquí..."></textarea>
+    <div class="journal-footer">
+      <div class="word-count" id="wordCount">0 palabras</div>
+      <button class="journal-save" onclick="clearJournal()">Limpiar</button>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">😴</div>
+      <div class="card-title">Higiene del sueño</div>
+      <div class="card-text">Mismo horario, sin pantallas 30 min antes, cuarto oscuro y fresco. Dormir bien es terapéutico en sí mismo.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏃</div>
+      <div class="card-title">Movimiento y ejercicio</div>
+      <div class="card-text">Reduce el cortisol y eleva la serotonina. Caminar 20 minutos al día ya hace una diferencia.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🛑</div>
+      <div class="card-title">Límites sanos</div>
+      <div class="card-text">Decir que no es una práctica activa de salud mental. Se puede aprender y se puede practicar.</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤗</div>
+      <div class="card-title">Red de apoyo</div>
+      <div class="card-text">Mantener conexiones significativas protege la salud mental. No hay que enfrentar todo solo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- -- RECURSOS AUDIOVISUALES -- -->
+<section class="section fade-in" id="recursos">
+  <div class="section-label">08 · para seguir</div>
+  <h2 class="section-title">Recursos audiovisuales</h2>
+  <p class="section-intro">Podcasts y meditaciones guiadas para continuar la práctica fuera de sesión.</p>
+
+  <div class="resource-card">
+    <div class="resource-icon resource-icon-green">🎧</div>
+    <div class="resource-body">
+      <div class="resource-title">Medita Podcast</div>
+      <div class="resource-desc">Ideal para aprender a vivir en el presente, reducir el estrés y conectar contigo mismo a través de la meditación guiada.</div>
+      <a class="resource-link" href="https://open.spotify.com/show/5BWdA6DnIYir81saKL7mRS" target="_blank">Escúchalo en Spotify →</a>
+    </div>
+  </div>
+
+  <div class="resource-card">
+    <div class="resource-icon resource-icon-lav">🧠</div>
+    <div class="resource-body">
+      <div class="resource-title">Entiende tu mente</div>
+      <div class="resource-desc">El podcast de psicología en español más escuchado. Aborda ansiedad, autoestima y relaciones de forma cercana y pedagógica.</div>
+      <a class="resource-link" href="https://open.spotify.com/show/0sGGLIDnnijRPLef7InllD" target="_blank">Escúchalo en Spotify →</a>
+    </div>
+  </div>
+
+  <div class="resource-card">
+    <div class="resource-icon resource-icon-sky">▶️</div>
+    <div class="resource-body">
+      <div class="resource-title">Meditación guiada · 6 minutos</div>
+      <div class="resource-desc">Una meditación breve para comenzar el día o regresar al presente en momentos de tensión.</div>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=IShkpOm63gg" target="_blank">Ver en YouTube →</a>
+    </div>
+  </div>
+
+  <div class="resource-card">
+    <div class="resource-icon resource-icon-sky">▶️</div>
+    <div class="resource-body">
+      <div class="resource-title">Meditación guiada · 12 minutos</div>
+      <div class="resource-desc">Una práctica más profunda para cuando tienes más tiempo y quieres una sesión completa de atención plena.</div>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=3oCC4NDgYrY" target="_blank">Ver en YouTube →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Guía de Bienestar Mental</strong></p>
+  <p class="footer-note">Este recurso complementa - no reemplaza - el trabajo terapéutico.<br>Si estás en crisis, busca apoyo profesional.</p>
+  <p class="footer-meta">Línea de la Vida · 800 911 2000 · México</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

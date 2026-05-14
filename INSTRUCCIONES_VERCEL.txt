@@ -1,0 +1,11 @@
+Guía bienestar — despliegue en Vercel
+=====================================
+
+1. Entra en https://vercel.com e inicia sesión.
+2. "Add New..." → Project → Importa esta carpeta (arrastra la carpeta "guia-bienestar" o súbela desde GitHub si la subes a un repo).
+3. Framework Preset: "Other" (no hay build; es HTML estático).
+4. Root Directory: deja la raíz del proyecto (donde está index.html).
+5. Build Command: déjalo vacío. Output: no aplica.
+6. Deploy.
+
+Al crear el proyecto en Vercel puedes poner el nombre del proyecto como "guia-bienestar" para la URL (guia-bienestar.vercel.app).
